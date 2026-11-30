@@ -1,0 +1,71 @@
+{
+  "task": "R09-T047",
+  "time": "2026-11-30T13:33:25.238212+00:00",
+  "paths": {
+    "solution": "NthPrime.ps1",
+    "test": "NthPrime.tests.ps1",
+    "example": ".meta/NthPrime.example.ps1"
+  },
+  "tool_versions": {
+    "pwsh": "7.7.0-rc.1",
+    "pester": "6.2.0",
+    "python": "3.14.7"
+  },
+  "reference_run": {
+    "Total": 5,
+    "Passed": 5,
+    "Failed": 0,
+    "PassedNames": [
+      "first prime",
+      "second prime",
+      "sixth prime",
+      "big prime",
+      "there is no zeroth prime"
+    ]
+  },
+  "stub_run": {
+    "Failed": 5,
+    "PassedNames": [],
+    "Total": 5,
+    "Passed": 0
+  },
+  "micro_examples": {
+    "explicit_return": {
+      "input": "function Get-Last { $l = @(); $l += 2; $l += 3; return $l[-1] }; $r = Get-Last; @{ type = $r.GetType().Name; isArray = ($r -is [array]); value = $r } | ConvertTo-Json -Compress",
+      "expected": {
+        "type": "Int32",
+        "isArray": false,
+        "value": 3
+      },
+      "actual": {
+        "type": "Int32",
+        "isArray": false,
+        "value": 3
+      }
+    },
+    "leaked_output_pitfall": {
+      "input": "function Get-LastLeaky { $l = [System.Collections.ArrayList]::new(); $l.Add(2); $l.Add(3); return $l[-1] }; $r = Get-LastLeaky; @{ type = $r.GetType().Name; isArray = ($r -is [array]); count = @($r).Count; values = @($r) } | ConvertTo-Json -Compress",
+      "expected": {
+        "type": "Object[]",
+        "isArray": true,
+        "count": 3,
+        "values": [
+          0,
+          1,
+          3
+        ]
+      },
+      "actual": {
+        "count": 3,
+        "type": "Object[]",
+        "isArray": true,
+        "values": [
+          0,
+          1,
+          3
+        ]
+      }
+    }
+  },
+  "failures": []
+}
