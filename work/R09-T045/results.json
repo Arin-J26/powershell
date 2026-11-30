@@ -1,0 +1,445 @@
+{
+  "exercise": "darts",
+  "resolved_paths": {
+    "solution": "Darts.ps1",
+    "test": "Darts.tests.ps1",
+    "example": ".meta/Darts.example.ps1"
+  },
+  "tool_versions": {
+    "python": "3.14.7",
+    "git": "git version 2.54.0 (Apple Git-157)",
+    "pwsh": "7.7.0-rc.1",
+    "pester": "6.2.0"
+  },
+  "pester_reference": {
+    "total_count": 13,
+    "passed_count": 13,
+    "failed_count": 0,
+    "skipped_count": 0,
+    "tests": [
+      {
+        "name": "Missed target",
+        "expanded_name": "Missed target",
+        "expanded_path": "Test Invoke-Darts.ps1.Missed target",
+        "block_name": "Test Invoke-Darts.ps1",
+        "result": "Passed"
+      },
+      {
+        "name": "On the outer circle",
+        "expanded_name": "On the outer circle",
+        "expanded_path": "Test Invoke-Darts.ps1.On the outer circle",
+        "block_name": "Test Invoke-Darts.ps1",
+        "result": "Passed"
+      },
+      {
+        "name": "On the middle circle",
+        "expanded_name": "On the middle circle",
+        "expanded_path": "Test Invoke-Darts.ps1.On the middle circle",
+        "block_name": "Test Invoke-Darts.ps1",
+        "result": "Passed"
+      },
+      {
+        "name": "On the inner circle",
+        "expanded_name": "On the inner circle",
+        "expanded_path": "Test Invoke-Darts.ps1.On the inner circle",
+        "block_name": "Test Invoke-Darts.ps1",
+        "result": "Passed"
+      },
+      {
+        "name": "Exactly on centre",
+        "expanded_name": "Exactly on centre",
+        "expanded_path": "Test Invoke-Darts.ps1.Exactly on centre",
+        "block_name": "Test Invoke-Darts.ps1",
+        "result": "Passed"
+      },
+      {
+        "name": "Near the centre",
+        "expanded_name": "Near the centre",
+        "expanded_path": "Test Invoke-Darts.ps1.Near the centre",
+        "block_name": "Test Invoke-Darts.ps1",
+        "result": "Passed"
+      },
+      {
+        "name": "Just within the inner circle",
+        "expanded_name": "Just within the inner circle",
+        "expanded_path": "Test Invoke-Darts.ps1.Just within the inner circle",
+        "block_name": "Test Invoke-Darts.ps1",
+        "result": "Passed"
+      },
+      {
+        "name": "Just outside the inner circle",
+        "expanded_name": "Just outside the inner circle",
+        "expanded_path": "Test Invoke-Darts.ps1.Just outside the inner circle",
+        "block_name": "Test Invoke-Darts.ps1",
+        "result": "Passed"
+      },
+      {
+        "name": "Just within the middle circle",
+        "expanded_name": "Just within the middle circle",
+        "expanded_path": "Test Invoke-Darts.ps1.Just within the middle circle",
+        "block_name": "Test Invoke-Darts.ps1",
+        "result": "Passed"
+      },
+      {
+        "name": "Just outside the middle circle",
+        "expanded_name": "Just outside the middle circle",
+        "expanded_path": "Test Invoke-Darts.ps1.Just outside the middle circle",
+        "block_name": "Test Invoke-Darts.ps1",
+        "result": "Passed"
+      },
+      {
+        "name": "Just within the outer circle",
+        "expanded_name": "Just within the outer circle",
+        "expanded_path": "Test Invoke-Darts.ps1.Just within the outer circle",
+        "block_name": "Test Invoke-Darts.ps1",
+        "result": "Passed"
+      },
+      {
+        "name": "Just outside the outer circle",
+        "expanded_name": "Just outside the outer circle",
+        "expanded_path": "Test Invoke-Darts.ps1.Just outside the outer circle",
+        "block_name": "Test Invoke-Darts.ps1",
+        "result": "Passed"
+      },
+      {
+        "name": "Asymmetric position between the inner and middle circles",
+        "expanded_name": "Asymmetric position between the inner and middle circles",
+        "expanded_path": "Test Invoke-Darts.ps1.Asymmetric position between the inner and middle circles",
+        "block_name": "Test Invoke-Darts.ps1",
+        "result": "Passed"
+      }
+    ]
+  },
+  "pester_stub": {
+    "total_count": 13,
+    "passed_count": 0,
+    "failed_count": 13,
+    "skipped_count": 0,
+    "stub_unsolved": true
+  },
+  "stub_hash_sha256_before": "bcb60e5d4a41a6faa41e6993d240e8e4cbf7af9b0c94dcaa3bec4b71df92649f",
+  "stub_hash_sha256_after": "bcb60e5d4a41a6faa41e6993d240e8e4cbf7af9b0c94dcaa3bec4b71df92649f",
+  "stub_unchanged": true,
+  "direct_checks_count": 16,
+  "direct_checks": [
+    {
+      "x": 0.0,
+      "y": 0.0,
+      "distance": 0.0,
+      "branch": "inner",
+      "expected": 10,
+      "actual": 10,
+      "match": true,
+      "operation_counts": {
+        "pow": 2,
+        "add": 1,
+        "sqrt": 1,
+        "distance_ops": 4,
+        "comparisons": 1,
+        "total_ops": 5
+      }
+    },
+    {
+      "x": -0.1,
+      "y": -0.1,
+      "distance": 0.1414213562373095,
+      "branch": "inner",
+      "expected": 10,
+      "actual": 10,
+      "match": true,
+      "operation_counts": {
+        "pow": 2,
+        "add": 1,
+        "sqrt": 1,
+        "distance_ops": 4,
+        "comparisons": 1,
+        "total_ops": 5
+      }
+    },
+    {
+      "x": 0.7,
+      "y": 0.7,
+      "distance": 0.9899494936611665,
+      "branch": "inner",
+      "expected": 10,
+      "actual": 10,
+      "match": true,
+      "operation_counts": {
+        "pow": 2,
+        "add": 1,
+        "sqrt": 1,
+        "distance_ops": 4,
+        "comparisons": 1,
+        "total_ops": 5
+      }
+    },
+    {
+      "x": 0.0,
+      "y": -1.0,
+      "distance": 1.0,
+      "branch": "inner",
+      "expected": 10,
+      "actual": 10,
+      "match": true,
+      "operation_counts": {
+        "pow": 2,
+        "add": 1,
+        "sqrt": 1,
+        "distance_ops": 4,
+        "comparisons": 1,
+        "total_ops": 5
+      }
+    },
+    {
+      "x": 1.0,
+      "y": 0.0,
+      "distance": 1.0,
+      "branch": "inner",
+      "expected": 10,
+      "actual": 10,
+      "match": true,
+      "operation_counts": {
+        "pow": 2,
+        "add": 1,
+        "sqrt": 1,
+        "distance_ops": 4,
+        "comparisons": 1,
+        "total_ops": 5
+      }
+    },
+    {
+      "x": 0.6,
+      "y": 0.8,
+      "distance": 1.0,
+      "branch": "inner",
+      "expected": 10,
+      "actual": 10,
+      "match": true,
+      "operation_counts": {
+        "pow": 2,
+        "add": 1,
+        "sqrt": 1,
+        "distance_ops": 4,
+        "comparisons": 1,
+        "total_ops": 5
+      }
+    },
+    {
+      "x": 0.8,
+      "y": -0.8,
+      "distance": 1.131370849898476,
+      "branch": "middle",
+      "expected": 5,
+      "actual": 5,
+      "match": true,
+      "operation_counts": {
+        "pow": 2,
+        "add": 1,
+        "sqrt": 1,
+        "distance_ops": 4,
+        "comparisons": 2,
+        "total_ops": 6
+      }
+    },
+    {
+      "x": 0.5,
+      "y": -4.0,
+      "distance": 4.031128874149275,
+      "branch": "middle",
+      "expected": 5,
+      "actual": 5,
+      "match": true,
+      "operation_counts": {
+        "pow": 2,
+        "add": 1,
+        "sqrt": 1,
+        "distance_ops": 4,
+        "comparisons": 2,
+        "total_ops": 6
+      }
+    },
+    {
+      "x": -5.0,
+      "y": 0.0,
+      "distance": 5.0,
+      "branch": "middle",
+      "expected": 5,
+      "actual": 5,
+      "match": true,
+      "operation_counts": {
+        "pow": 2,
+        "add": 1,
+        "sqrt": 1,
+        "distance_ops": 4,
+        "comparisons": 2,
+        "total_ops": 6
+      }
+    },
+    {
+      "x": 3.0,
+      "y": 4.0,
+      "distance": 5.0,
+      "branch": "middle",
+      "expected": 5,
+      "actual": 5,
+      "match": true,
+      "operation_counts": {
+        "pow": 2,
+        "add": 1,
+        "sqrt": 1,
+        "distance_ops": 4,
+        "comparisons": 2,
+        "total_ops": 6
+      }
+    },
+    {
+      "x": -3.6,
+      "y": -3.6,
+      "distance": 5.091168824543142,
+      "branch": "outer",
+      "expected": 1,
+      "actual": 1,
+      "match": true,
+      "operation_counts": {
+        "pow": 2,
+        "add": 1,
+        "sqrt": 1,
+        "distance_ops": 4,
+        "comparisons": 3,
+        "total_ops": 7
+      }
+    },
+    {
+      "x": -7.0,
+      "y": 7.0,
+      "distance": 9.899494936611665,
+      "branch": "outer",
+      "expected": 1,
+      "actual": 1,
+      "match": true,
+      "operation_counts": {
+        "pow": 2,
+        "add": 1,
+        "sqrt": 1,
+        "distance_ops": 4,
+        "comparisons": 3,
+        "total_ops": 7
+      }
+    },
+    {
+      "x": 0.0,
+      "y": 10.0,
+      "distance": 10.0,
+      "branch": "outer",
+      "expected": 1,
+      "actual": 1,
+      "match": true,
+      "operation_counts": {
+        "pow": 2,
+        "add": 1,
+        "sqrt": 1,
+        "distance_ops": 4,
+        "comparisons": 3,
+        "total_ops": 7
+      }
+    },
+    {
+      "x": 6.0,
+      "y": -8.0,
+      "distance": 10.0,
+      "branch": "outer",
+      "expected": 1,
+      "actual": 1,
+      "match": true,
+      "operation_counts": {
+        "pow": 2,
+        "add": 1,
+        "sqrt": 1,
+        "distance_ops": 4,
+        "comparisons": 3,
+        "total_ops": 7
+      }
+    },
+    {
+      "x": 7.1,
+      "y": -7.1,
+      "distance": 10.040916292848975,
+      "branch": "miss",
+      "expected": 0,
+      "actual": 0,
+      "match": true,
+      "operation_counts": {
+        "pow": 2,
+        "add": 1,
+        "sqrt": 1,
+        "distance_ops": 4,
+        "comparisons": 3,
+        "total_ops": 7
+      }
+    },
+    {
+      "x": -9.0,
+      "y": 9.0,
+      "distance": 12.727922061357855,
+      "branch": "miss",
+      "expected": 0,
+      "actual": 0,
+      "match": true,
+      "operation_counts": {
+        "pow": 2,
+        "add": 1,
+        "sqrt": 1,
+        "distance_ops": 4,
+        "comparisons": 3,
+        "total_ops": 7
+      }
+    }
+  ],
+  "operation_model": {
+    "complexity": "O(1)",
+    "worst_case_total_ops": 7,
+    "branches": {
+      "inner": {
+        "condition": "distance <= 1",
+        "score": 10,
+        "pow": 2,
+        "add": 1,
+        "sqrt": 1,
+        "distance_ops": 4,
+        "comparisons": 1,
+        "total_ops": 5
+      },
+      "middle": {
+        "condition": "1 < distance <= 5",
+        "score": 5,
+        "pow": 2,
+        "add": 1,
+        "sqrt": 1,
+        "distance_ops": 4,
+        "comparisons": 2,
+        "total_ops": 6
+      },
+      "outer": {
+        "condition": "5 < distance <= 10",
+        "score": 1,
+        "pow": 2,
+        "add": 1,
+        "sqrt": 1,
+        "distance_ops": 4,
+        "comparisons": 3,
+        "total_ops": 7
+      },
+      "miss": {
+        "condition": "distance > 10 (default)",
+        "score": 0,
+        "pow": 2,
+        "add": 1,
+        "sqrt": 1,
+        "distance_ops": 4,
+        "comparisons": 3,
+        "total_ops": 7
+      }
+    }
+  },
+  "status": "PASS"
+}
