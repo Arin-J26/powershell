@@ -1,0 +1,192 @@
+{
+  "task": "R09-T049",
+  "time": "2026-11-30T14:12:18.542786+00:00",
+  "tools": {
+    "pwsh_pester_exit_code": 0,
+    "PowerShell": "7.7.0-rc.1",
+    "Pester": "6.2.0",
+    "python": "3.14.7"
+  },
+  "expectations": {
+    "reference_total": 12,
+    "named_cases": [
+      "Test Invoke-PrimeFactors.ps1",
+      "no factors",
+      "prime number"
+    ]
+  },
+  "runs": [
+    {
+      "name": "real-reference",
+      "input": {
+        "reference": "configured .meta/PrimeFactors.example.ps1"
+      },
+      "command": [
+        "/Library/Frameworks/Python.framework/Versions/3.14/bin/python3",
+        "/Users/arinjain/Desktop/powershell/tools/course_checks/r09-t049.py"
+      ],
+      "expected_status": "passed",
+      "actual_status": "passed",
+      "expected_exit_code": 0,
+      "actual_exit_code": 0,
+      "expected_pester_exit_code": 0,
+      "actual_pester_exit_code": 0,
+      "total": 12,
+      "discovered": 12,
+      "not_run": 0,
+      "passed": 12,
+      "failed": 0,
+      "passed_names": [
+        "no factors",
+        "prime number",
+        "another prime number",
+        "square of a prime",
+        "product of the first prime",
+        "cube of a prime",
+        "product of second prime",
+        "product of third prime",
+        "product of first and second prime",
+        "product of primes and non-primes",
+        "product of primes",
+        "factors include a large prime"
+      ],
+      "failed_names": [],
+      "stdout": "@@R09_T049_RESULT@@{\"status\":\"passed\",\"child_returncode\":0,\"total\":12,\"discovered\":12,\"not_run\":0,\"passed\":12,\"failed\":0,\"passed_names\":[\"no factors\",\"prime number\",\"another prime number\",\"square of a prime\",\"product of the first prime\",\"cube of a prime\",\"product of second prime\",\"product of third prime\",\"product of first and second prime\",\"product of primes and non-primes\",\"product of primes\",\"factors include a large prime\"],\"failed_names\":[],\"stdout\":\"@@R09_T049_RESULT@@{\\\"failed_names\\\":[],\\\"passed_names\\\":[\\\"no factors\\\",\\\"prime number\\\",\\\"another prime number\\\",\\\"square of a prime\\\",\\\"product of the first prime\\\",\\\"cube of a prime\\\",\\\"product of second prime\\\",\\\"product of third prime\\\",\\\"product of first and second prime\\\",\\\"product of primes and non-primes\\\",\\\"product of primes\\\",\\\"factors include a large prime\\\"],\\\"total\\\":12,\\\"status\\\":\\\"completed\\\",\\\"failed\\\":0,\\\"discovered\\\":12,\\\"not_run\\\":0,\\\"passed\\\":12}\\n\",\"stderr\":\"\",\"learner_hashes_before\":{\"solution\":\"a0994c21644d06d3f293da94fd61baff0abaeae9216000bc986b4ff6ef337d49\",\"test\":\"ab00f351f27b1ba129a5370945abe61fb168866594adaca47bdd11cc80dde1ad\"},\"learner_hashes_after\":{\"solution\":\"a0994c21644d06d3f293da94fd61baff0abaeae9216000bc986b4ff6ef337d49\",\"test\":\"ab00f351f27b1ba129a5370945abe61fb168866594adaca47bdd11cc80dde1ad\"}}\nPrime Factors: 12 executed cases, 12 passed, 0 failed (passed).\n",
+      "stderr": "",
+      "hashes_before": {
+        "solution": "a0994c21644d06d3f293da94fd61baff0abaeae9216000bc986b4ff6ef337d49",
+        "test": "ab00f351f27b1ba129a5370945abe61fb168866594adaca47bdd11cc80dde1ad"
+      },
+      "hashes_after": {
+        "solution": "a0994c21644d06d3f293da94fd61baff0abaeae9216000bc986b4ff6ef337d49",
+        "test": "ab00f351f27b1ba129a5370945abe61fb168866594adaca47bdd11cc80dde1ad"
+      },
+      "temporary_entries_before": [],
+      "temporary_entries_after": []
+    },
+    {
+      "name": "deliberately-failing-reference",
+      "input": {
+        "reference_source": "Function Invoke-PrimeFactors() { throw \"deliberate reference failure\" }\n"
+      },
+      "command": [
+        "/Library/Frameworks/Python.framework/Versions/3.14/bin/python3",
+        "/Users/arinjain/Desktop/powershell/tools/course_checks/r09-t049.py",
+        "--reference-path",
+        "/var/folders/wc/xcw0krb9087083kqs1mpmf080000gn/T/r09-t049-check-nvf130g6/FailingPrimeFactors.ps1"
+      ],
+      "expected_status": "failed-tests",
+      "actual_status": "failed-tests",
+      "expected_exit_code": 1,
+      "actual_exit_code": 1,
+      "expected_pester_exit_code": 1,
+      "actual_pester_exit_code": 1,
+      "total": 12,
+      "discovered": 12,
+      "not_run": 0,
+      "passed": 0,
+      "failed": 12,
+      "passed_names": [],
+      "failed_names": [
+        "no factors",
+        "prime number",
+        "another prime number",
+        "square of a prime",
+        "product of the first prime",
+        "cube of a prime",
+        "product of second prime",
+        "product of third prime",
+        "product of first and second prime",
+        "product of primes and non-primes",
+        "product of primes",
+        "factors include a large prime"
+      ],
+      "stdout": "@@R09_T049_RESULT@@{\"status\":\"failed-tests\",\"child_returncode\":1,\"total\":12,\"discovered\":12,\"not_run\":0,\"passed\":0,\"failed\":12,\"passed_names\":[],\"failed_names\":[\"no factors\",\"prime number\",\"another prime number\",\"square of a prime\",\"product of the first prime\",\"cube of a prime\",\"product of second prime\",\"product of third prime\",\"product of first and second prime\",\"product of primes and non-primes\",\"product of primes\",\"factors include a large prime\"],\"stdout\":\"@@R09_T049_RESULT@@{\\\"passed\\\":0,\\\"discovered\\\":12,\\\"failed\\\":12,\\\"not_run\\\":0,\\\"status\\\":\\\"completed\\\",\\\"total\\\":12,\\\"passed_names\\\":[],\\\"failed_names\\\":[\\\"no factors\\\",\\\"prime number\\\",\\\"another prime number\\\",\\\"square of a prime\\\",\\\"product of the first prime\\\",\\\"cube of a prime\\\",\\\"product of second prime\\\",\\\"product of third prime\\\",\\\"product of first and second prime\\\",\\\"product of primes and non-primes\\\",\\\"product of primes\\\",\\\"factors include a large prime\\\"]}\\n\",\"stderr\":\"\",\"learner_hashes_before\":{\"solution\":\"a0994c21644d06d3f293da94fd61baff0abaeae9216000bc986b4ff6ef337d49\",\"test\":\"ab00f351f27b1ba129a5370945abe61fb168866594adaca47bdd11cc80dde1ad\"},\"learner_hashes_after\":{\"solution\":\"a0994c21644d06d3f293da94fd61baff0abaeae9216000bc986b4ff6ef337d49\",\"test\":\"ab00f351f27b1ba129a5370945abe61fb168866594adaca47bdd11cc80dde1ad\"}}\nPrime Factors: 12 executed cases, 0 passed, 12 failed (failed-tests).\n",
+      "stderr": "",
+      "hashes_before": {
+        "solution": "a0994c21644d06d3f293da94fd61baff0abaeae9216000bc986b4ff6ef337d49",
+        "test": "ab00f351f27b1ba129a5370945abe61fb168866594adaca47bdd11cc80dde1ad"
+      },
+      "hashes_after": {
+        "solution": "a0994c21644d06d3f293da94fd61baff0abaeae9216000bc986b4ff6ef337d49",
+        "test": "ab00f351f27b1ba129a5370945abe61fb168866594adaca47bdd11cc80dde1ad"
+      },
+      "temporary_entries_before": [],
+      "temporary_entries_after": []
+    },
+    {
+      "name": "empty-test-selection",
+      "input": {
+        "full_name_filter": "R09_T049_NO_MATCH"
+      },
+      "command": [
+        "/Library/Frameworks/Python.framework/Versions/3.14/bin/python3",
+        "/Users/arinjain/Desktop/powershell/tools/course_checks/r09-t049.py",
+        "--full-name-filter",
+        "R09_T049_NO_MATCH"
+      ],
+      "expected_status": "zero-tests",
+      "actual_status": "zero-tests",
+      "expected_exit_code": 2,
+      "actual_exit_code": 2,
+      "expected_pester_exit_code": 2,
+      "actual_pester_exit_code": 2,
+      "total": 0,
+      "discovered": 12,
+      "not_run": 12,
+      "passed": 0,
+      "failed": 0,
+      "passed_names": [],
+      "failed_names": [],
+      "stdout": "@@R09_T049_RESULT@@{\"status\":\"zero-tests\",\"child_returncode\":2,\"total\":0,\"discovered\":12,\"not_run\":12,\"passed\":0,\"failed\":0,\"passed_names\":[],\"failed_names\":[],\"stdout\":\"@@R09_T049_RESULT@@{\\\"passed\\\":0,\\\"status\\\":\\\"completed\\\",\\\"failed_names\\\":[],\\\"passed_names\\\":[],\\\"discovered\\\":12,\\\"not_run\\\":12,\\\"failed\\\":0,\\\"total\\\":0}\\n\",\"stderr\":\"\",\"learner_hashes_before\":{\"solution\":\"a0994c21644d06d3f293da94fd61baff0abaeae9216000bc986b4ff6ef337d49\",\"test\":\"ab00f351f27b1ba129a5370945abe61fb168866594adaca47bdd11cc80dde1ad\"},\"learner_hashes_after\":{\"solution\":\"a0994c21644d06d3f293da94fd61baff0abaeae9216000bc986b4ff6ef337d49\",\"test\":\"ab00f351f27b1ba129a5370945abe61fb168866594adaca47bdd11cc80dde1ad\"}}\nPrime Factors: 0 executed cases, 0 passed, 0 failed (zero-tests).\n",
+      "stderr": "",
+      "hashes_before": {
+        "solution": "a0994c21644d06d3f293da94fd61baff0abaeae9216000bc986b4ff6ef337d49",
+        "test": "ab00f351f27b1ba129a5370945abe61fb168866594adaca47bdd11cc80dde1ad"
+      },
+      "hashes_after": {
+        "solution": "a0994c21644d06d3f293da94fd61baff0abaeae9216000bc986b4ff6ef337d49",
+        "test": "ab00f351f27b1ba129a5370945abe61fb168866594adaca47bdd11cc80dde1ad"
+      },
+      "temporary_entries_before": [],
+      "temporary_entries_after": []
+    },
+    {
+      "name": "interrupted-run",
+      "input": {
+        "interrupt_point": "after temporary copy, before Pester invocation"
+      },
+      "command": [
+        "/Library/Frameworks/Python.framework/Versions/3.14/bin/python3",
+        "/Users/arinjain/Desktop/powershell/tools/course_checks/r09-t049.py",
+        "--simulate-interrupt"
+      ],
+      "expected_status": "interrupted",
+      "actual_status": "interrupted",
+      "expected_exit_code": 130,
+      "actual_exit_code": 130,
+      "expected_pester_exit_code": null,
+      "actual_pester_exit_code": null,
+      "total": null,
+      "discovered": null,
+      "not_run": null,
+      "passed": null,
+      "failed": null,
+      "passed_names": [],
+      "failed_names": [],
+      "stdout": "@@R09_T049_RESULT@@{\"status\":\"interrupted\",\"child_returncode\":null,\"total\":null,\"discovered\":null,\"not_run\":null,\"passed\":null,\"failed\":null}\n",
+      "stderr": "",
+      "hashes_before": {
+        "solution": "a0994c21644d06d3f293da94fd61baff0abaeae9216000bc986b4ff6ef337d49",
+        "test": "ab00f351f27b1ba129a5370945abe61fb168866594adaca47bdd11cc80dde1ad"
+      },
+      "hashes_after": {
+        "solution": "a0994c21644d06d3f293da94fd61baff0abaeae9216000bc986b4ff6ef337d49",
+        "test": "ab00f351f27b1ba129a5370945abe61fb168866594adaca47bdd11cc80dde1ad"
+      },
+      "temporary_entries_before": [],
+      "temporary_entries_after": []
+    }
+  ],
+  "failures": []
+}
